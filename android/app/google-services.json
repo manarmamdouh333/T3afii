@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "157825823312",
+    "project_id": "t3afi-108e7",
+    "storage_bucket": "t3afi-108e7.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:157825823312:android:1ff5e52e45adfbb0911755",
+        "android_client_info": {
+          "package_name": "com.example.t3afi_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBKIbLvkohJ4-KL2chhoyaybmjMPHGGgpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
